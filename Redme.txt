@@ -1,0 +1,19 @@
+# IPTV Pro Multi-Recorder
+
+Zaawansowana nagrywarka do strumieni IPTV z obsługą catching-up (archiwum), EPG i inteligentnym systemem ratowania nagrań.
+
+## Główne funkcje:
+- **Globalna Kolejka**: Planuj nagrania z wielu kanałów (AXN, HBO, Polsat itp.) i nagrywaj je szeregowo.
+- **Stabilny Zapis AXN**: Specjalny profil przeglądarki zapobiega odrzucaniu połączeń przez serwer.
+- **Smart Fallback**: Jeśli nagranie ze wszystkimi ścieżkami zawiedzie, program automatycznie ratuje sesję w trybie standardowym.
+- **Edytor Czasu i Nazw**: Możliwość precyzyjnego ustawienia godziny startu/końca dla każdego pliku.
+- **Wielokrotna Lokalizacja**: Możliwość przypisania innego folderu zapisu dla każdej audycji.
+
+## Instalacja:
+1. Zainstaluj Pythona.
+2. Uruchom `install_requirements.bat`.
+3. Umieść plik `ffmpeg.exe` w folderze ze skryptem.
+4. Uruchom `IPTV Pro - Global Queue Stable Edition.py`.
+
+## Uwagi:
+Program monitoruje przyrost danych przez pierwsze 60 sekund nagrania. Jeśli plik nie rośnie, skrypt automatycznie podejmuje próbę ratunkową.
